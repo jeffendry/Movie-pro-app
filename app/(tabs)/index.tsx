@@ -1,11 +1,4 @@
-import {
-  View,
-  Text,
-  ActivityIndicator,
-  ScrollView,
-  Image,
-  FlatList,
-} from "react-native";
+import {View, Text, ActivityIndicator, ScrollView, Image, FlatList } from "react-native";
 import { useRouter } from "expo-router";
 
 import useFetch from "@/services/usefetch";

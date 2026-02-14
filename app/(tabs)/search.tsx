@@ -26,16 +26,12 @@ const Search = () => {
     setSearchQuery(text);
   };
 
-  // Debounced search effect
+ 
   useEffect(() => {
     const timeoutId = setTimeout(async () => {
       if (searchQuery.trim()) {
         await loadMovies();
 
-        // Call updateSearchCount only if there are results
-        if (movies?.length! > 0 && movies?.[0]) {
-          await updateSearchCount(searchQuery, movies[0]);
-        }
       } else {
         reset();
       }
@@ -98,7 +94,7 @@ const Search = () => {
               movies?.length! > 0 && (
                 <Text className="text-xl text-white font-bold">
                   Search Results for{" "}
-                  <Text className="text-accent">{searchQuery}</Text>
+                  <Text className="text-rose-500">{searchQuery}</Text>
                 </Text>
               )}
           </>
@@ -109,7 +105,7 @@ const Search = () => {
               <Text className="text-center text-gray-500">
                 {searchQuery.trim()
                   ? "No movies found"
-                  : "Start typing to search for movies"}
+                  : "Search for a movie"}
               </Text>
             </View>
           ) : null

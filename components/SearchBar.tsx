@@ -16,7 +16,7 @@ const SearchBar = ({ placeholder, value, onChangeText, onPress }: Props) => {
         source={icons.search}
         className="w-5 h-5"
         resizeMode="contain"
-        tintColor="#ffffff"
+        tintColor="#ff0000"
       />
       <TextInput
         onPress={onPress}
@@ -24,7 +24,7 @@ const SearchBar = ({ placeholder, value, onChangeText, onPress }: Props) => {
         value={value}
         onChangeText={onChangeText}
         className="flex-1 ml-2 text-white"
-        placeholderTextColor="#000000"
+        placeholderTextColor="#ffffff"
       />
     </View>
   );
